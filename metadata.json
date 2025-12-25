@@ -1,0 +1,7 @@
+{
+  "name": "Random Dame Facebook 2025",
+  "description": "A high-performance lucky wheel application for 'daming' accounts, featuring a dark neon danger aesthetic and local storage persistence.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
